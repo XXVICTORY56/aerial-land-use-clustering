@@ -1,0 +1,6 @@
+method,features,k,sampled_silhouette
+K-Means,colour,21,0.1032
+K-Means,colour+texture,21,0.0920
+Ward,colour,21,0.0758
+Ward,colour+texture,21,0.0872
+K-Means,colour,24,0.1104
